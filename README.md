@@ -1,8 +1,6 @@
 # UAS-Keamanan-Integritas-Data-Kelompok-10
 Tugas UAS Mata Kuliah Keamanan dan Integritas Data   Kelompok 10.
 
-# UAS Keamanan dan Integritas Data – Kelompok 10
-
 ## IDENTITAS KELOMPOK
 
 **Kelompok 10**
